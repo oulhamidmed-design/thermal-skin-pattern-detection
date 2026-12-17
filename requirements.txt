@@ -1,0 +1,10 @@
+# CPU build of PyTorch (GPU training runs in the SageMaker container)
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.16.0
+numpy==2.5.5
+opencv-python-headless==5.1.0.95
+scikit-learn==1.10.0
+matplotlib==3.11.2
+fastapi==0.168.1
+uvicorn==0.58.0
+python-multipart==0.0.35

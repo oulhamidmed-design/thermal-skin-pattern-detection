@@ -1,0 +1,13 @@
+.venv*/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+data/
+runs/*
+!runs/local/
+runs/local/*
+!runs/local/model.pt
+!runs/local/metrics.json
+!runs/local/history.json
+!runs/local/confusion_matrix.png
+!runs/local/training_curves.png

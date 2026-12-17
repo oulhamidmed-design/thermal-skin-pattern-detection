@@ -1,0 +1,67 @@
+{
+  "test_size": 360,
+  "accuracy": 0.9583333333333334,
+  "precision_macro": 0.9642857142857143,
+  "recall_macro": 0.9583333333333334,
+  "f1_macro": 0.9586747997764947,
+  "abnormal_vs_normal": {
+    "precision": 1.0,
+    "recall": 0.9444444444444444,
+    "f1": 0.9714285714285714
+  },
+  "per_class": {
+    "normal": {
+      "precision": 0.8571428571428571,
+      "recall": 1.0,
+      "f1-score": 0.9230769230769231,
+      "support": 90.0
+    },
+    "hotspot": {
+      "precision": 1.0,
+      "recall": 0.8666666666666667,
+      "f1-score": 0.9285714285714286,
+      "support": 90.0
+    },
+    "coldspot": {
+      "precision": 1.0,
+      "recall": 0.9666666666666667,
+      "f1-score": 0.9830508474576272,
+      "support": 90.0
+    },
+    "asymmetric": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 90.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      90,
+      0,
+      0,
+      0
+    ],
+    [
+      12,
+      78,
+      0,
+      0
+    ],
+    [
+      3,
+      0,
+      87,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      90
+    ]
+  ],
+  "best_epoch": 24,
+  "best_val_f1": 0.9778506637832642,
+  "parameters": 294516
+}

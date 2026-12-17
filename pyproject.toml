@@ -1,0 +1,18 @@
+[project]
+name = "thermal-skin-pattern-detection"
+version = "1.0.0"
+description = "Détection de motifs cutanés anormaux sur des images thermiques (OpenCV + CNN PyTorch, entraînement AWS SageMaker)"
+requires-python = ">=3.11"
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+src = ["src"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]
+addopts = "-q"

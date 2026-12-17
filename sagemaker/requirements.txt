@@ -1,0 +1,4 @@
+# Installed in the SageMaker PyTorch container (torch is already there)
+opencv-python-headless
+scikit-learn
+matplotlib
